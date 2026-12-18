@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://floweree1-art.github.io/sitemap.xml
